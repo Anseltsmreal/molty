@@ -1,0 +1,42 @@
+{
+  "heal_threshold": 70,
+  "ep_threshold": 60,
+  "sensitivity": 0.8,
+  "dashboard_port": 5000,
+  "fov": 400,
+  "auto_loot_range": 200,
+  "aimbot_strength": 0.7,
+  "safe_distance": 300,
+  "room_delay": 5,
+  "max_ping": 150,
+  "preferred_room": "asia",
+  "loot_priority": {
+    "AWM": 100,
+    "M24": 95,
+    "M416": 90,
+    "AKM": 85,
+    "SCAR-L": 80,
+    "Level 3 Helmet": 75,
+    "Level 3 Vest": 70,
+    "Med Kit": 65,
+    "First Aid": 60,
+    "Energy Drink": 55
+  },
+  "hotkeys": {
+    "loot": "f",
+    "shoot": "mouse1",
+    "heal": "h",
+    "jump": "space"
+  },
+  "detection": {
+    "min_confidence": 0.75,
+    "hp_roi": [30, 80, 100, 400],
+    "ep_roi": [30, 80, 450, 750],
+    "minimap_roi": [50, 250, 50, 250]
+  },
+  "performance": {
+    "fps_target": 33,
+    "cpu_limit": 80,
+    "memory_limit": 2000
+  }
+}
